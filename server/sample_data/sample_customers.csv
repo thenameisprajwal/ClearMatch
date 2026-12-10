@@ -1,0 +1,23 @@
+customerId,sourceSystem,name,dob,phone,email,address,ucic,ucicVerified,ucicVerificationSource
+BR001,Branch,Rahul Sharma,10/05/1999,9876543210,rahul@gmail.com,"12 MG Road, Bengaluru, Karnataka 560001",UC1001,true,Core_Banking
+WEB102,Website,Rahul Kumar Sharma,10/05/1999,+91 98765 43210,RAHUL@GMAIL.COM,"12 MG Road, Bengaluru, Karnataka 560001",UC1001,true,Digital_Onboarding
+MOB203,Mobile,R K Sharma,10/05/1999,9876543210,rahul@gmail.com,"12 MG Road, Bengaluru, Karnataka 560001",UC1001,true,Digital_Onboarding
+BR004,Branch,Priya Rao,22/03/1990,9123456780,priya.rao@example.com,"8 Brigade Road, Bengaluru, Karnataka 560025",,,
+WEB205,Website,PRIYA  RAO,22-03-1990,+91 91234 56780,priya.rao@example.com,"8 Brigade Road, Bengaluru, Karnataka 560025",,,
+BR006,Branch,Amit Kumar,05/11/1985,9988776655,amit.kumar@example.com,"14 FC Road, Pune, Maharashtra 411004",,,
+MOB207,Mobile,Amit Kummar,05/11/1985,9988776655,,"14 FC Road, Pune, Maharashtra 411004",,,
+BR008,Branch,Sneha Iyer,,9845012345,,"7 Lake View Road, Chennai, Tamil Nadu 600001",,,
+WEB209,Website,Sneha K Iyer,,9000011111,sneha.iyer@example.com,"7 Lake View Road, Chennai, Tamil Nadu 600001",,,
+LEG010,Legacy,Vikram Singh,,9811122233,,,,,
+BR011,Branch,Vikram Singh,14/07/1978,9811122233,,,,,
+BR012,Branch,Suresh Patel,01/03/1962,9822233344,patel.family@example.com,"9 Gandhi Nagar, Ahmedabad, Gujarat 380001",,,
+WEB213,Website,Suresh Patel,18/09/1990,9822233344,patel.family@example.com,"9 Gandhi Nagar, Ahmedabad, Gujarat 380001",,,
+BR014,Branch,Anita Mehta,12/12/1975,9833344455,,"21 Hill Road, Mumbai, Maharashtra 400050",,,
+MOB215,Mobile,Rohan Mehta,03/04/2001,9833344455,,"21 Hill Road, Mumbai, Maharashtra 400050",,,
+BR016,Branch,Karan Malhotra,09/08/1992,9844455566,karan.m@example.com,"3 Connaught Place, New Delhi, Delhi 110001",UC2001,true,Core_Banking
+MOB217,Mobile,Karan Malhotra,09/08/1992,9844455566,karan.m@example.com,"3 Connaught Place, New Delhi, Delhi 110001",UC2002,true,Digital_Onboarding
+BR018,Branch,Neha Verma,17/06/1988,9855566677,,,UC3001,true,Core_Banking
+LEG019,Legacy,Pooja Nair,02/02/1995,9866677788,,,UC3001,true,Legacy_Import
+BR020,Branch,Deepa Menon,30/01/1993,9877788899,deepa.menon@example.com,"5 Marine Drive, Kochi, Kerala 682001",,,
+1001,Branch,Arjun Nair,11/11/1991,9888899900,arjun.nair@example.com,"2 Beach Road, Kozhikode, Kerala 673001",,,
+1001,Website,Meera Pillai,25/08/1996,9899900011,meera.p@example.com,"6 Temple Road, Thrissur, Kerala 680001",,,
